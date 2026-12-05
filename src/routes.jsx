@@ -179,7 +179,7 @@ const router = createBrowserRouter([
   },
   {
     path: '/sponsorship',
-    element: withSuspense(SponsorshipOpenPage),
+    element: withSuspense(Sponsorship),
   },
 
   // ── Admin Panel Routes ───────────────────────────────────────────────────
